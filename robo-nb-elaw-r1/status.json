@@ -1,0 +1,8 @@
+{
+  "running": false,
+  "pid": 10608,
+  "last_execution": "2026-03-27 08:29",
+  "last_error": "Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception\nStacktrace:\n\tchromedriver!GetHandleVerifier [0x111cdf3+10b03]\n\tchromedriver!GetHandleVerifier [0x111cf24+10c34]\n\tchromedriver!(No symbol) [0xf01f5e]\n\tchromedriver!(No symbol) [0xf3f4b7]\n\tchromedriver!(No symbol) [0xf6d9c6]\n\tchromedriver!(No symbol) [0xf68e42]\n\tchromedriver!(No symbol) [0xf68462]\n\tchromedriver!(No symbol) [0xed534e]\n\tchromedriver!(No symbol) [0xed58ee]\n\tchromedriver!(No symbol) [0xed5dcd]\n\tchromedriver!GetHandleVerifier [0x13848b9+2785c9]\n\tchromedriver!GetHandleVerifier [0x137feb5+273bc5]\n\tchromedriver!GetHandleVerifier [0x139e06b+291d7b]\n\tchromedriver!GetHandleVerifier [0x1135cc8+299d8]\n\tchromedriver!GetHandleVerifier [0x113d9fd+3170d]\n\tchromedriver!(No symbol) [0xed4ee9]\n\tchromedriver!(No symbol) [0xed4530]\n\tchromedriver!GetHandleVerifier [0x14d2e9f+3c6baf]\n\tKERNEL32!BaseThreadInitThunk [0x76e0fcc9+19]\n\tntdll!RtlGetAppContainerNamedObjectPath [0x77cb82ae+11e]\n\tntdll!RtlGetAppContainerNamedObjectPath [0x77cb827e+ee]\n",
+  "updated_at": "2026-03-30 14:24:54",
+  "progress": null
+}

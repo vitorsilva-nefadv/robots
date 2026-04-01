@@ -1,0 +1,8 @@
+{
+  "running": false,
+  "pid": 13408,
+  "last_execution": "2026-03-27 08:00",
+  "last_error": "Erro de conexão ao tentar login: HTTPSConnectionPool(host='reports.elawio.com.br', port=443): Max retries exceeded with url: /Auth/LoginClient (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x000001689ED441A0>: Failed to resolve 'reports.elawio.com.br' ([Errno 11001] getaddrinfo failed)\")). Verifique se o servidor está acessível.",
+  "updated_at": "2026-04-01 09:08:33",
+  "progress": null
+}

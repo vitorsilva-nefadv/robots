@@ -1,0 +1,55 @@
+# 🤖 Robo NB eLaw
+
+Automação em **Python + Selenium** desenvolvida para acessar o portal **eLaw**, autenticar com credenciais do usuário, gerar relatórios de processos e baixar automaticamente os arquivos em formato `.xlsx` ou `.csv` para integração com o Power BI.
+
+---
+
+## 📁 Estrutura do Projeto
+
+robo-nb-elaw/
+│
+├── main.py # Script principal: loop diário com controle de horário útil
+├── config.py # Centraliza variáveis, diretórios e configurações (.env)
+├── requirements.txt # Lista de dependências do projeto
+├── .env.example # Exemplo de arquivo de configuração de ambiente
+├── README.md # Este arquivo
+│
+├── downloads_temp/ # Pasta temporária de downloads (limpa a cada execução)
+├── logs/ # Armazena logs rotativos do robô
+│
+└── services/ # Módulos internos do robô
+├── auth.py # Login/logout no portal eLaw
+├── driver_factory.py # Configuração do navegador (Chrome) via Selenium
+├── reports_processos.py # Geração do relatório de processos (captura ID)
+├── baixar_relatorio.py # Download do arquivo e movimentação para pasta final
+├── utils.py # Funções auxiliares (tempo, download, interatividade)
+└── init.py # Inicialização do pacote Python
+
+---
+
+## ⚙️ Pré-requisitos
+
+- Python **3.11+** (recomendado: 3.12 ou 3.13)
+- Google Chrome instalado
+- Acesso ao portal eLaw (usuário/senha válidos)
+- Internet ativa (para baixar o `chromedriver` automaticamente)
+
+---
+
+## 🧩 Instalação
+
+1. **Clone ou extraia** o projeto:
+
+   ```bash
+   git clone https://github.com/razerz2/robo-nb-elaw-r2.git
+   cd robo-nb-elaw-r2
+
+   ```
+
+2. **Instale as dependências** do projeto:
+   py -m ensurepip --upgrade
+   py -m pip install --upgrade pip setuptools wheel
+   py -m pip install -r requirements.txt
+
+3. **Rode o robô no PowerShell ou CMD** o projeto:
+   py main.py

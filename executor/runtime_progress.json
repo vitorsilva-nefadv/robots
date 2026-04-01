@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "run_id": "20260401T133034-3def9879",
+  "command": "run-due",
+  "status": "success",
+  "total": 1,
+  "completed": 1,
+  "succeeded": 1,
+  "failed": 0,
+  "skipped": 0,
+  "percent": 100,
+  "current_robot": null,
+  "started_at": "2026-04-01T13:30:34Z",
+  "finished_at": "2026-04-01T13:31:19Z",
+  "message": "Lote finalizado. Sucesso: 1/1.",
+  "robots": {
+    "robo_nb_cobcloud_r3": {
+      "status": "success",
+      "percent": 100,
+      "phase": "finished",
+      "message": "Concluido com sucesso.",
+      "started_at": "2026-04-01T13:30:34Z",
+      "finished_at": "2026-04-01T13:31:19Z",
+      "error": null
+    }
+  }
+}

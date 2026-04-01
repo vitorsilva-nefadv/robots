@@ -1,0 +1,8 @@
+{
+  "running": false,
+  "pid": 5260,
+  "last_execution": "2026-03-26 09:29",
+  "last_error": "Message: \nStacktrace:\n\tchromedriver!GetHandleVerifier [0x98cdf3+10b03]\n\tchromedriver!GetHandleVerifier [0x98cf24+10c34]\n\tchromedriver!(No symbol) [0x772120]\n\tchromedriver!(No symbol) [0x7babca]\n\tchromedriver!(No symbol) [0x7bae6b]\n\tchromedriver!(No symbol) [0x7fd0b2]\n\tchromedriver!(No symbol) [0x7ddb54]\n\tchromedriver!(No symbol) [0x7fa9a5]\n\tchromedriver!(No symbol) [0x7dd8a6]\n\tchromedriver!(No symbol) [0x7b0229]\n\tchromedriver!(No symbol) [0x7b0fe4]\n\tchromedriver!GetHandleVerifier [0xbf48b9+2785c9]\n\tchromedriver!GetHandleVerifier [0xbefeb5+273bc5]\n\tchromedriver!GetHandleVerifier [0xc0e06b+291d7b]\n\tchromedriver!GetHandleVerifier [0x9a5cc8+299d8]\n\tchromedriver!GetHandleVerifier [0x9ad9fd+3170d]\n\tchromedriver!GetHandleVerifier [0x9958c8+195d8]\n\tchromedriver!GetHandleVerifier [0x995a92+197a2]\n\tchromedriver!GetHandleVerifier [0x97ee9a+2baa]\n\tKERNEL32!BaseThreadInitThunk [0x7787fcc9+19]\n\tntdll!RtlGetAppContainerNamedObjectPath [0x779c82ae+11e]\n\tntdll!RtlGetAppContainerNamedObjectPath [0x779c827e+ee]\n",
+  "updated_at": "2026-03-30 11:08:18",
+  "progress": null
+}

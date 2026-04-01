@@ -1,0 +1,175 @@
+"""Manifesto central dos robos.
+
+Etapa 4: somente cadastro e validacao basica.
+Sem execucao real e sem scheduler continuo.
+"""
+
+ROBOTS = [
+    {
+        "id": "robo_nb",
+        "name": "Robo NB",
+        "path": "robo-nb",
+        "entry_module": "main",
+        "entry_function": "run_once",
+        "execution_mode": "direct",
+        "enabled": True,
+        "timeout_seconds": 1800,
+        "uses_status_json": True,
+        "uses_state_json": False,
+        "allow_concurrency": False,
+        "tags": ["nb", "http-reports"],
+        "schedule": {
+            "mode": "interval",
+            "interval_minutes": 60,
+            "timezone": "America/Campo_Grande",
+            "weekdays": [0, 1, 2, 3, 4],
+            "daily_window": {
+                "start": "08:00",
+                "end": "18:00"
+            },
+        }
+    },
+    {
+        "id": "robo_nb_cobcloud_r1",
+        "name": "Robo NB CobCloud R1",
+        "path": "robo-nb-cobcloud-r1",
+        "entry_module": "main",
+        "entry_function": "run_once",
+        "execution_mode": "direct",
+        "enabled": True,
+        "timeout_seconds": 1800,
+        "uses_status_json": True,
+        "uses_state_json": False,
+        "allow_concurrency": False,
+        "tags": ["cobcloud", "database"],
+        "schedule": {
+            "mode": "fixed_times",
+            "times": ["08:30"],
+            "timezone": "America/Campo_Grande",
+            "weekdays": [0, 1, 2, 3, 4]
+        },
+        "env_overrides": {"FINAL_DIR": "./output/final"},
+    },
+    {
+        "id": "robo_nb_cobcloud_r2",
+        "name": "Robo NB CobCloud R2",
+        "path": "robo-nb-cobcloud-r2",
+        "entry_module": "main",
+        "entry_function": "run_once",
+        "execution_mode": "direct",
+        "enabled": True,
+        "timeout_seconds": 1800,
+        "uses_status_json": True,
+        "uses_state_json": False,
+        "allow_concurrency": False,
+        "tags": ["cobcloud", "database"],
+        "schedule": {
+            "mode": "fixed_times",
+            "times": ["09:00"],
+            "timezone": "America/Campo_Grande",
+            "weekdays": [0, 1, 2, 3, 4]
+        },
+        "env_overrides": {"FINAL_DIR": "./output/final"},
+    },
+    {
+        "id": "robo_nb_cobcloud_r3",
+        "name": "Robo NB CobCloud R3",
+        "path": "robo-nb-cobcloud-r3",
+        "entry_module": "main",
+        "entry_function": "run_once",
+        "execution_mode": "direct",
+        "enabled": True,
+        "timeout_seconds": 1800,
+        "uses_status_json": True,
+        "uses_state_json": False,
+        "allow_concurrency": False,
+        "tags": ["cobcloud", "database"],
+        "schedule": {
+            "mode": "fixed_times",
+            "times": ["09:30"],
+            "timezone": "America/Campo_Grande",
+            "weekdays": [0, 1, 2, 3, 4]
+        },
+        "env_overrides": {"FINAL_DIR": "./output/final"},
+    },
+    {
+        "id": "robo_nb_elaw_r1",
+        "name": "Robo NB eLaw R1",
+        "path": "robo-nb-elaw-r1",
+        "entry_module": "main",
+        "entry_function": "run_once",
+        "execution_mode": "subprocess",
+        "enabled": True,
+        "timeout_seconds": 3600,
+        "uses_status_json": True,
+        "uses_state_json": True,
+        "allow_concurrency": False,
+        "tags": ["elaw", "selenium", "checkpoint"],
+        "schedule": {
+            "mode": "fixed_times",
+            "times": ["10:00"],
+            "timezone": "America/Campo_Grande",
+            "weekdays": [0, 1, 2, 3, 4]
+        },
+    },
+    {
+        "id": "robo_nb_elaw_r2",
+        "name": "Robo NB eLaw R2",
+        "path": "robo-nb-elaw-r2",
+        "entry_module": "main",
+        "entry_function": "run_once",
+        "execution_mode": "subprocess",
+        "enabled": True,
+        "timeout_seconds": 3600,
+        "uses_status_json": True,
+        "uses_state_json": True,
+        "allow_concurrency": False,
+        "tags": ["elaw", "selenium", "checkpoint"],
+        "schedule": {
+            "mode": "fixed_times",
+            "times": ["10:30"],
+            "timezone": "America/Campo_Grande",
+            "weekdays": [0, 1, 2, 3, 4]
+        },
+    },
+    {
+        "id": "robo_nb_elaw_r3",
+        "name": "Robo NB eLaw R3",
+        "path": "robo-nb-elaw-r3",
+        "entry_module": "main",
+        "entry_function": "run_once",
+        "execution_mode": "subprocess",
+        "enabled": True,
+        "timeout_seconds": 3600,
+        "uses_status_json": True,
+        "uses_state_json": True,
+        "allow_concurrency": False,
+        "tags": ["elaw", "selenium", "checkpoint"],
+        "schedule": {
+            "mode": "fixed_times",
+            "times": ["11:00"],
+            "timezone": "America/Campo_Grande",
+            "weekdays": [0, 1, 2, 3, 4]
+        },
+    },
+    {
+        "id": "robo_nb_elaw_r4",
+        "name": "Robo NB eLaw R4",
+        "path": "robo-nb-elaw-r4",
+        "entry_module": "main",
+        "entry_function": "run_once",
+        "execution_mode": "subprocess",
+        "enabled": True,
+        "timeout_seconds": 3600,
+        "uses_status_json": True,
+        "uses_state_json": True,
+        "allow_concurrency": False,
+        "tags": ["elaw", "selenium", "checkpoint"],
+        "schedule": {
+            "mode": "fixed_times",
+            "times": ["11:30"],
+            "timezone": "America/Campo_Grande",
+            "weekdays": [0, 1, 2, 3, 4]
+        },
+    },
+]

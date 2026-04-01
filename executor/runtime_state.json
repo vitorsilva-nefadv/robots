@@ -1,0 +1,66 @@
+{
+  "version": 1,
+  "robots": {
+    "robo_nb_cobcloud_r2": {
+      "last_started_at": "2026-04-01T13:08:33Z",
+      "last_finished_at": "2026-04-01T13:08:34Z",
+      "last_attempt_at": "2026-04-01T13:08:33Z",
+      "last_status": "success",
+      "last_success_at": "2026-04-01T13:08:34Z",
+      "last_run_key": "2026-04-01 09:00"
+    },
+    "robo_nb_cobcloud_r1": {
+      "last_started_at": "2026-04-01T12:30:06Z",
+      "last_finished_at": "2026-04-01T12:34:20Z",
+      "last_attempt_at": "2026-04-01T12:30:06Z",
+      "last_status": "success",
+      "last_success_at": "2026-04-01T12:34:20Z",
+      "last_run_key": "2026-04-01 08:30"
+    },
+    "robo_nb": {
+      "last_started_at": "2026-04-01T13:00:20Z",
+      "last_finished_at": "2026-04-01T13:08:33Z",
+      "last_attempt_at": "2026-04-01T13:00:20Z",
+      "last_status": "success",
+      "last_success_at": "2026-04-01T13:08:33Z"
+    },
+    "robo_nb_cobcloud_r3": {
+      "last_started_at": "2026-04-01T13:30:34Z",
+      "last_finished_at": "2026-04-01T13:31:19Z",
+      "last_attempt_at": "2026-04-01T13:30:34Z",
+      "last_status": "success",
+      "last_success_at": "2026-04-01T13:31:19Z",
+      "last_run_key": "2026-04-01 09:30"
+    },
+    "robo_nb_elaw_r1": {
+      "last_started_at": "2026-03-30T18:22:27Z",
+      "last_finished_at": "2026-03-30T18:24:58Z",
+      "last_attempt_at": "2026-03-30T18:22:27Z",
+      "last_status": "failure",
+      "last_run_key": "2026-03-30 10:00"
+    },
+    "robo_nb_elaw_r2": {
+      "last_started_at": "2026-03-30T14:30:33Z",
+      "last_finished_at": "2026-03-30T14:31:47Z",
+      "last_attempt_at": "2026-03-30T14:30:33Z",
+      "last_status": "failure",
+      "last_run_key": "2026-03-30 10:30"
+    },
+    "robo_nb_elaw_r3": {
+      "last_started_at": "2026-03-30T15:00:47Z",
+      "last_finished_at": "2026-03-30T15:08:23Z",
+      "last_attempt_at": "2026-03-30T15:00:47Z",
+      "last_status": "success",
+      "last_success_at": "2026-03-30T15:08:23Z",
+      "last_run_key": "2026-03-30 11:00"
+    },
+    "robo_nb_elaw_r4": {
+      "last_started_at": "2026-03-30T15:30:53Z",
+      "last_finished_at": "2026-03-30T15:32:07Z",
+      "last_attempt_at": "2026-03-30T15:30:53Z",
+      "last_status": "failure",
+      "last_success_at": "2026-03-29T16:48:34Z",
+      "last_run_key": "2026-03-30 11:30"
+    }
+  }
+}
